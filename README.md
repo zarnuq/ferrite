@@ -15,7 +15,8 @@ Pick tools from the **View** dropdown (top left):
 - **Automated** — passive and active scanner (plus deep-scan differential probes), Crawler,
   content Discovery, race-condition tester, authorization comparison across identities,
   API import (OpenAPI, Postman, GraphQL, WSDL), public callbacks via Interactsh.
-- **Browser** — Open Chromium button (dedicated profile, CA trusted automatically),
+- **Browser** — Open Chromium button (dedicated profile, CA trusted automatically, presents itself as
+  Chrome on Windows),
   Browser Lab recording/replay and browser-auth session capture.
 - **Sessions** — cookie jar, per-user identities, login macros.
 - **Logger, Search, Reports, Dashboard, Extensions** (Python SDK in `sdk/`, example in

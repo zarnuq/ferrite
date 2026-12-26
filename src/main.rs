@@ -576,7 +576,7 @@ impl eframe::App for App {
                 }
                 ui.separator();
                 if ui.button("Open Chromium")
-                    .on_hover_text("Launch Chromium through Ferrite with automatic HTTPS certificate handling")
+                    .on_hover_text("Launch Chromium through Ferrite as Chrome on Windows, with automatic HTTPS certificate handling")
                     .clicked()
                 {
                     self.status = match browser::launch(self.listen_addr) {
